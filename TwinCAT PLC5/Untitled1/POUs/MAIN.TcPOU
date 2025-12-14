@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <POU Name="MAIN" Id="{1b36da9f-1c95-4615-b505-c56e774183ca}" SpecialFunc="None">
+    <Declaration><![CDATA[PROGRAM MAIN
+VAR
+Burner_1 :Burner_Main;
+END_VAR
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[Burner_1();]]></ST>
+    </Implementation>
+  </POU>
+</TcPlcObject>
